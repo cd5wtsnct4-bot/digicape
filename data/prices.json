@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:04:39Z",
+  "generated_at": "2026-11-29T23:48:27Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -19,6 +19,12 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
+        "takealot": {
+          "price": 1999.0,
+          "price_text": "R 1,999",
+          "url": "",
+          "stale": false
+        },
         "istore": {
           "price": 1999.0,
           "price_text": "R1 999",
@@ -36,6 +42,18 @@
           "price_text": "R2 839",
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
+        },
+        "takealot": {
+          "price": 2499.0,
+          "price_text": "R 2,499",
+          "url": "",
+          "stale": false
+        },
+        "amazon": {
+          "price": 2499.0,
+          "price_text": "R2 499.00",
+          "url": "https://www.amazon.co.za/Apple-Cancellation-Headphones-Transparency-Personalised/dp/B0DGJ7M995",
+          "stale": false
         }
       }
     },
@@ -47,6 +65,12 @@
           "price": 2549.0,
           "price_text": "R2 549",
           "url": "https://www.digicape.co.za/category/airpods-all",
+          "stale": false
+        },
+        "takealot": {
+          "price": 2299.0,
+          "price_text": "R 2,299",
+          "url": "",
           "stale": false
         },
         "istore": {
@@ -79,6 +103,12 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
+        "takealot": {
+          "price": 13465.0,
+          "price_text": "R 13,465",
+          "url": "",
+          "stale": false
+        },
         "istore": {
           "price": 11499.0,
           "price_text": "R11 499",
@@ -95,6 +125,12 @@
           "price": 5099.0,
           "price_text": "R5 099",
           "url": "https://www.digicape.co.za/category/airpods-all",
+          "stale": false
+        },
+        "takealot": {
+          "price": 4499.0,
+          "price_text": "R 4,499",
+          "url": "",
           "stale": false
         },
         "istore": {
@@ -133,6 +169,13 @@
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
+        "amazon": {
+          "price": 21498.0,
+          "price_text": "R21 498.00",
+          "url": "https://www.amazon.co.za/Apple-MacBook-13-inch-Laptop-10-core/dp/B0GR1P2GC5",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 25499.0,
           "price_text": "R25 499",
@@ -150,6 +193,13 @@
           "price_text": "R50 899",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 38999.0,
+          "price_text": "R38 999.00",
+          "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         },
         "istore": {
           "price": 35999.0,
@@ -247,6 +297,13 @@
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
+        "takealot": {
+          "price": 14799.0,
+          "price_text": "R 14,799",
+          "url": "",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 12999.0,
           "price_text": "R12 999",
@@ -313,6 +370,12 @@
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         },
+        "amazon": {
+          "price": 7499.0,
+          "price_text": "R7 499.00",
+          "url": "https://www.amazon.co.za/Apple-Cellular-Smartwatch-Starlight-Aluminium/dp/B0FQFT6XYL",
+          "stale": false
+        },
         "istore": {
           "price": 5149.0,
           "price_text": "R5 149",
@@ -365,6 +428,12 @@
           "price": 8999.0,
           "price_text": "R8 999",
           "url": "https://www.digicape.co.za/category/watch-all",
+          "stale": false
+        },
+        "amazon": {
+          "price": 7999.0,
+          "price_text": "R7 999.00",
+          "url": "https://amazon.co.za/Apple-Watch-Smartwatch-Aluminium-Always/dp/B0FQG1VWHW",
           "stale": false
         }
       }
@@ -523,6 +592,13 @@
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
+        "amazon": {
+          "price": 13499.0,
+          "price_text": "R13 499.00",
+          "url": "https://www.amazon.co.za/Apple-iPad-Air-11-inch-M4/dp/B0GQWC3GV9",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 13499.0,
           "price_text": "R13 499",
@@ -594,6 +670,13 @@
           "price_text": "R8 299",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 6998.0,
+          "price_text": "R6 998.00",
+          "url": "https://www.amazon.co.za/Apple-iPad-A16-chip-11-inch/dp/B0DZ78275R",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -618,6 +701,13 @@
           "price_text": "R19 299",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 17281.75,
+          "price_text": "R17 281.75",
+          "url": "https://www.amazon.co.za/Apple-iPad-Air-13-inch-Landscape/dp/B0D3JBG3FP",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -654,6 +744,13 @@
           "price_text": "R12 199",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 18299.0,
+          "price_text": "R18 299.00",
+          "url": "https://www.amazon.co.za/Apple-iPad-mini-A17-Pro/dp/B0DK43XKCQ",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         },
         "istore": {
           "price": 10999.0,
@@ -708,6 +805,13 @@
           "price_text": "R30 899",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 19999.0,
+          "price_text": "R19 999.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-Plus-128-Intelligence/dp/B0DGHPQY7L",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -720,6 +824,13 @@
           "price_text": "R22 299",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 19999.0,
+          "price_text": "R19 999.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-256GB-ProMotion-Resistance/dp/B0FQG2GDD9",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         },
         "istore": {
           "price": 20999.0,
@@ -739,6 +850,13 @@
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
+        "amazon": {
+          "price": 33999.0,
+          "price_text": "R33 999.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-Pro-256GB-Breakthrough/dp/B0FQFZM6QC",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 24999.0,
           "price_text": "R24 999",
@@ -756,6 +874,13 @@
           "price_text": "R29 699",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 26999.0,
+          "price_text": "R26 999.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-Pro-Max-256GB/dp/B0FQFH63DX",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         },
         "istore": {
           "price": 27999.0,
