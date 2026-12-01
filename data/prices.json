@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:17:01Z",
+  "generated_at": "2026-12-01T01:09:13Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -17,12 +17,6 @@
           "price": 1599.0,
           "price_text": "R1 599",
           "url": "https://www.digicape.co.za/category/airpods-all",
-          "stale": false
-        },
-        "takealot": {
-          "price": 1499.0,
-          "price_text": "R 1,499",
-          "url": "",
           "stale": false
         },
         "istore": {
@@ -43,6 +37,12 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
+        "takealot": {
+          "price": 3499.0,
+          "price_text": "R 3,499",
+          "url": "",
+          "stale": false
+        },
         "amazon": {
           "price": 2499.0,
           "price_text": "R2 499.00",
@@ -56,8 +56,8 @@
       "title": "AirPods 5",
       "prices": {
         "digicape": {
-          "price": 2549.0,
-          "price_text": "R2 549",
+          "price": 2849.0,
+          "price_text": "R2 849",
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
@@ -92,14 +92,14 @@
       "title": "AirPods Max 2",
       "prices": {
         "digicape": {
-          "price": 11499.0,
-          "price_text": "R11 499",
+          "price": 12149.0,
+          "price_text": "R12 149",
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
         "takealot": {
-          "price": 13465.0,
-          "price_text": "R 13,465",
+          "price": 13399.0,
+          "price_text": "R 13,399",
           "url": "",
           "stale": false
         },
@@ -140,8 +140,8 @@
       "title": "Apple TV 4K (4th Gen)",
       "prices": {
         "digicape": {
-          "price": 6299.0,
-          "price_text": "R6 299",
+          "price": 7699.0,
+          "price_text": "R7 699",
           "url": "https://www.digicape.co.za/category/apple-tv",
           "stale": false
         },
@@ -158,14 +158,14 @@
       "title": "13-inch MacBook Air M5",
       "prices": {
         "digicape": {
-          "price": 24499.0,
-          "price_text": "R24 499",
+          "price": 26999.0,
+          "price_text": "R26 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
         "amazon": {
-          "price": 21498.0,
-          "price_text": "R21 498.00",
+          "price": 22999.0,
+          "price_text": "R22 999.00",
           "url": "https://www.amazon.co.za/Apple-MacBook-13-inch-Laptop-10-core/dp/B0GR1P2GC5",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -183,8 +183,8 @@
       "title": "14-inch MacBook Pro M5",
       "prices": {
         "digicape": {
-          "price": 50899.0,
-          "price_text": "R50 899",
+          "price": 53999.0,
+          "price_text": "R53 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -208,8 +208,8 @@
       "title": "14-inch MacBook Pro M6",
       "prices": {
         "digicape": {
-          "price": 41599.0,
-          "price_text": "R41 599",
+          "price": 39999.0,
+          "price_text": "R39 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -226,8 +226,8 @@
       "title": "15-inch MacBook Air M5",
       "prices": {
         "digicape": {
-          "price": 30499.0,
-          "price_text": "R30 499",
+          "price": 28699.0,
+          "price_text": "R28 699",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -244,8 +244,8 @@
       "title": "Mac Mini (M5 Pro)",
       "prices": {
         "digicape": {
-          "price": 34999.0,
-          "price_text": "R34 999",
+          "price": 36499.0,
+          "price_text": "R36 499",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -256,8 +256,8 @@
       "title": "Mac Studio (M5 Max)",
       "prices": {
         "digicape": {
-          "price": 50999.0,
-          "price_text": "R50 999",
+          "price": 53999.0,
+          "price_text": "R53 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -268,8 +268,8 @@
       "title": "Mac mini M6",
       "prices": {
         "digicape": {
-          "price": 18499.0,
-          "price_text": "R18 499",
+          "price": 18999.0,
+          "price_text": "R18 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -311,8 +311,8 @@
       "title": "MacBook Pro 16-inch (M5 chip)",
       "prices": {
         "digicape": {
-          "price": 61099.0,
-          "price_text": "R61 099",
+          "price": 64999.0,
+          "price_text": "R64 999",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -323,8 +323,8 @@
       "title": "MacBook Pro with PROLED XDR Display (14-inch)",
       "prices": {
         "digicape": {
-          "price": 60999.0,
-          "price_text": "R60 999",
+          "price": 62499.0,
+          "price_text": "R62 499",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -335,8 +335,8 @@
       "title": "MacBook Pro with PROLED XDR Display (16-inch)",
       "prices": {
         "digicape": {
-          "price": 71999.0,
-          "price_text": "R71 999",
+          "price": 73499.0,
+          "price_text": "R73 499",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -347,8 +347,8 @@
       "title": "iMac 24-Inch (M6 chip)",
       "prices": {
         "digicape": {
-          "price": 34999.0,
-          "price_text": "R34 999",
+          "price": 36299.0,
+          "price_text": "R36 299",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         }
@@ -359,8 +359,8 @@
       "title": "Apple Watch SE 3 Sport Band",
       "prices": {
         "digicape": {
-          "price": 5699.0,
-          "price_text": "R5 699",
+          "price": 5999.0,
+          "price_text": "R5 999",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         },
@@ -437,8 +437,8 @@
       "title": "Apple Watch Series 12 Milanese Loop",
       "prices": {
         "digicape": {
-          "price": 10299.0,
-          "price_text": "R10 299",
+          "price": 10999.0,
+          "price_text": "R10 999",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -449,8 +449,8 @@
       "title": "Apple Watch Series 12 Sport Band",
       "prices": {
         "digicape": {
-          "price": 9099.0,
-          "price_text": "R9 099",
+          "price": 9699.0,
+          "price_text": "R9 699",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -533,8 +533,8 @@
       "title": "Apple Watch Ultra 4 Alpine Loop",
       "prices": {
         "digicape": {
-          "price": 18299.0,
-          "price_text": "R18 299",
+          "price": 19499.0,
+          "price_text": "R19 499",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -545,8 +545,8 @@
       "title": "Apple Watch Ultra 4 Milanese Loop",
       "prices": {
         "digicape": {
-          "price": 20499.0,
-          "price_text": "R20 499",
+          "price": 21999.0,
+          "price_text": "R21 999",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -557,8 +557,8 @@
       "title": "Apple Watch Ultra 4 Trail Loop",
       "prices": {
         "digicape": {
-          "price": 18299.0,
-          "price_text": "R18 299",
+          "price": 19499.0,
+          "price_text": "R19 499",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -569,8 +569,8 @@
       "title": "Apple Watch Ultra 4 with Ocean Band",
       "prices": {
         "digicape": {
-          "price": 18299.0,
-          "price_text": "R18 299",
+          "price": 19499.0,
+          "price_text": "R19 499",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         }
@@ -581,14 +581,14 @@
       "title": "11-inch iPad Air M4",
       "prices": {
         "digicape": {
-          "price": 15199.0,
-          "price_text": "R15 199",
+          "price": 16199.0,
+          "price_text": "R16 199",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
         "amazon": {
-          "price": 13499.0,
-          "price_text": "R13 499.00",
+          "price": 11999.0,
+          "price_text": "R11 999.00",
           "url": "https://www.amazon.co.za/Apple-iPad-Air-11-inch-M4/dp/B0GQWC3GV9",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -606,8 +606,8 @@
       "title": "11-inch iPad Pro M5",
       "prices": {
         "digicape": {
-          "price": 24499.0,
-          "price_text": "R24 499",
+          "price": 25999.0,
+          "price_text": "R25 999",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
@@ -624,8 +624,8 @@
       "title": "13-inch iPad Air M4",
       "prices": {
         "digicape": {
-          "price": 19299.0,
-          "price_text": "R19 299",
+          "price": 20499.0,
+          "price_text": "R20 499",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
@@ -642,8 +642,8 @@
       "title": "13-inch iPad Pro M5",
       "prices": {
         "digicape": {
-          "price": 30699.0,
-          "price_text": "R30 699",
+          "price": 32499.0,
+          "price_text": "R32 499",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
@@ -666,8 +666,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 6998.0,
-          "price_text": "R6 998.00",
+          "price": 7499.0,
+          "price_text": "R7 499.00",
           "url": "https://www.amazon.co.za/Apple-iPad-A16-chip-11-inch/dp/B0DZ78275R",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -759,8 +759,8 @@
       "title": "iPhone 15",
       "prices": {
         "digicape": {
-          "price": 16999.0,
-          "price_text": "R16 999",
+          "price": 17299.0,
+          "price_text": "R17 299",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
@@ -814,8 +814,8 @@
       "title": "iPhone 17",
       "prices": {
         "digicape": {
-          "price": 22299.0,
-          "price_text": "R22 299",
+          "price": 23499.0,
+          "price_text": "R23 499",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
@@ -870,8 +870,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 26999.0,
-          "price_text": "R26 999.00",
+          "price": 27999.0,
+          "price_text": "R27 999.00",
           "url": "https://www.amazon.co.za/Apple-iPhone-Pro-Max-256GB/dp/B0FQFH63DX",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -889,8 +889,8 @@
       "title": "iPhone 17e",
       "prices": {
         "digicape": {
-          "price": 17299.0,
-          "price_text": "R17 299",
+          "price": 18299.0,
+          "price_text": "R18 299",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
@@ -907,8 +907,8 @@
       "title": "iPhone 18 Pro",
       "prices": {
         "digicape": {
-          "price": 29799.0,
-          "price_text": "R29 799",
+          "price": 31499.0,
+          "price_text": "R31 499",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
@@ -925,8 +925,8 @@
       "title": "iPhone 18 Pro Max",
       "prices": {
         "digicape": {
-          "price": 32299.0,
-          "price_text": "R32 299",
+          "price": 33999.0,
+          "price_text": "R33 999",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
