@@ -13,18 +13,8 @@
     "retailer": "digicape",
     "category": "mac",
     "name": "MacBook Air 15-inch (M5 chip)",
-    "price_text": "R28 699",
-    "price": 28699.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.digicape.co.za/category/mac-all"
-  },
-  {
-    "retailer": "digicape",
-    "category": "mac",
-    "name": "MacBook Pro 14-inch (M6 chip)",
-    "price_text": "R39 999",
-    "price": 39999.0,
+    "price_text": "R32 499",
+    "price": 32499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.digicape.co.za/category/mac-all"
@@ -55,6 +45,16 @@
     "name": "MacBook Air 13-inch (M5 chip)",
     "price_text": "R26 999",
     "price": 26999.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.digicape.co.za/category/mac-all"
+  },
+  {
+    "retailer": "digicape",
+    "category": "mac",
+    "name": "MacBook Pro 14-inch (M6 chip)",
+    "price_text": "R42 999",
+    "price": 42999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.digicape.co.za/category/mac-all"
