@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:20:39Z",
+  "generated_at": "2026-12-04T07:37:27Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -214,8 +214,8 @@
       "title": "14-inch MacBook Pro M6",
       "prices": {
         "digicape": {
-          "price": 42999.0,
-          "price_text": "R42 999",
+          "price": 40499.0,
+          "price_text": "R40 499",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -232,8 +232,8 @@
       "title": "15-inch MacBook Air M5",
       "prices": {
         "digicape": {
-          "price": 32499.0,
-          "price_text": "R32 499",
+          "price": 28699.0,
+          "price_text": "R28 699",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -274,8 +274,8 @@
       "title": "Mac mini M6",
       "prices": {
         "digicape": {
-          "price": 18999.0,
-          "price_text": "R18 999",
+          "price": 17599.0,
+          "price_text": "R17 599",
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
@@ -298,8 +298,8 @@
           "stale": false
         },
         "takealot": {
-          "price": 12999.0,
-          "price_text": "R 12,999",
+          "price": 14799.0,
+          "price_text": "R 14,799",
           "url": "",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -851,8 +851,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 35499.0,
-          "price_text": "R35 499.00",
+          "price": 33999.0,
+          "price_text": "R33 999.00",
           "url": "https://www.amazon.co.za/Apple-iPhone-Pro-256GB-Breakthrough/dp/B0FQFZM6QC",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
