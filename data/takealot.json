@@ -2,20 +2,6 @@
   {
     "retailer": "takealot",
     "category": "mac",
-    "name": "Apple MacBook Pro 14-inch Apple M6 Chip 12C CPU 12C GPU 32GB RAM 1TB SSD",
-    "price_text": "R 49,999",
-    "price": 49999.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "mac",
-    "name": "Apple MacBook Pro with PROLED XDR Display 14\"M5 Pro 18/20C 48GB RAM 1TB",
-    "price_text": "R 77,999",
-    "price": 77999.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "mac",
     "name": "Apple MacBook Pro with PROLED XDR Display 16\" M5 Max 18/32C 36GB RAM 2TB",
     "price_text": "R 99,999",
     "price": 99999.0
@@ -23,16 +9,9 @@
   {
     "retailer": "takealot",
     "category": "mac",
-    "name": "Apple MacBook Neo 13 A18 Pro 6 Core CPU 5 Core GPU 8GB RAM 512GB SSD",
-    "price_text": "R 14,799",
-    "price": 14799.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "mac",
-    "name": "Apple MacBook Pro 14-inch Apple M6 Chip 12C CPU 12C GPU 16GB RAM 1TB SSD",
-    "price_text": "R 39,999",
-    "price": 39999.0
+    "name": "Apple MacBook Neo 13 A18 Pro 6 Core CPU 5 Core GPU 8GB RAM 256GB SSD",
+    "price_text": "R 12,999",
+    "price": 12999.0
   },
   {
     "retailer": "takealot",
@@ -44,9 +23,16 @@
   {
     "retailer": "takealot",
     "category": "mac",
-    "name": "Apple MacBook Pro 16 M5 Max 18 Core CPU 32 Core GPU 36GB RAM 2TB SSD",
-    "price_text": "R 84,999",
-    "price": 84999.0
+    "name": "Apple MacBook Pro with PROLED XDR Display 16\" M5 Pro 18C/20C 48GB RAM 1TB",
+    "price_text": "R 80,999",
+    "price": 80999.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "mac",
+    "name": "Apple MacBook Pro with PROLED XDR Display 14\"M5 Pro 18/20C 48GB RAM 1TB",
+    "price_text": "R 77,999",
+    "price": 77999.0
   },
   {
     "retailer": "takealot",
@@ -58,16 +44,44 @@
   {
     "retailer": "takealot",
     "category": "mac",
-    "name": "Apple MacBook Pro with PROLED XDR Display 16\" M5 Pro 18C/20C 48GB RAM 1TB",
-    "price_text": "R 80,999",
-    "price": 80999.0
+    "name": "Apple MacBook Pro 14-inch Apple M6 Chip 12C CPU 12C GPU 32GB RAM 1TB SSD",
+    "price_text": "R 49,999",
+    "price": 49999.0
   },
   {
     "retailer": "takealot",
     "category": "mac",
-    "name": "Apple MacBook Pro 16 M5 Max 18 Core CPU 40 Core GPU 48GB RAM 2TB SSD",
-    "price_text": "R 97,999",
-    "price": 97999.0
+    "name": "Apple MacBook Pro 16 M5 Max 18 Core CPU 32 Core GPU 36GB RAM 2TB SSD",
+    "price_text": "R 84,999",
+    "price": 84999.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "mac",
+    "name": "Apple MacBook Neo 13 A18 Pro 6 Core CPU 5 Core GPU 8GB RAM 512GB SSD",
+    "price_text": "R 15,395",
+    "price": 15395.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "mac",
+    "name": "Apple MacBook Pro 14-inch Apple M6 Chip 12C CPU 12C GPU 16GB RAM 1TB SSD",
+    "price_text": "R 39,999",
+    "price": 39999.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "airpods",
+    "name": "Apple AirPods 5",
+    "price_text": "R 2,399",
+    "price": 2399.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "airpods",
+    "name": "Apple AirPods 5 with Wireless Charging Case",
+    "price_text": "R 2,799",
+    "price": 2799.0
   },
   {
     "retailer": "takealot",
@@ -79,16 +93,23 @@
   {
     "retailer": "takealot",
     "category": "airpods",
-    "name": "Apple AirPods 4",
+    "name": "Apple AirPods Max 2",
+    "price_text": "R 13,399",
+    "price": 13399.0
+  },
+  {
+    "retailer": "takealot",
+    "category": "appletv",
+    "name": "Apple Siri Remote",
     "price_text": "R 1,499",
     "price": 1499.0
   },
   {
     "retailer": "takealot",
     "category": "airpods",
-    "name": "Apple AirPods Max 2",
-    "price_text": "R 13,399",
-    "price": 13399.0
+    "name": "Apple AirPods Pro 3",
+    "price_text": "R 4,999",
+    "price": 4999.0
   },
   {
     "retailer": "takealot",
@@ -107,29 +128,8 @@
   {
     "retailer": "takealot",
     "category": "airpods",
-    "name": "Apple AirPods Pro 3",
-    "price_text": "R 4,999",
-    "price": 4999.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "appletv",
-    "name": "Apple Siri Remote",
+    "name": "Apple AirPods 4",
     "price_text": "R 1,499",
     "price": 1499.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "airpods",
-    "name": "Apple AirPods 5",
-    "price_text": "R 2,399",
-    "price": 2399.0
-  },
-  {
-    "retailer": "takealot",
-    "category": "airpods",
-    "name": "Apple AirPods 5 with Wireless Charging Case",
-    "price_text": "R 2,799",
-    "price": 2799.0
   }
 ]
