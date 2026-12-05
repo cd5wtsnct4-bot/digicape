@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:02:11Z",
+  "generated_at": "2026-12-05T15:31:49Z",
   "models": [
     {
       "name": "MacBook Neo",
@@ -176,7 +176,7 @@
                   "image": "catalog/_products/2026/Mac/MacBook_Neo/MacBook_Neo_TouchID/MacBook_Neo_TouchID_Blush/MacBook_Neo_TouchID_Blush_0.jpg",
                   "has_quantity": "1",
                   "sort_order": "3",
-                  "quantity": "7",
+                  "quantity": "5",
                   "option_1_name": "Processor",
                   "option_1_hex": "#000000",
                   "option_1_swatch": "0",
