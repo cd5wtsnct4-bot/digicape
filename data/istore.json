@@ -152,9 +152,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display XDR",
-    "price_text": "R86 999",
-    "price": 86999.0,
+    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R73 499",
+    "price": 73499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -162,9 +162,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R73 499",
-    "price": 73499.0,
+    "name": "Apple Studio Display XDR",
+    "price_text": "R86 999",
+    "price": 86999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -243,8 +243,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 18 Pro",
-    "price_text": "R0",
-    "price": 0.0,
+    "price_text": "R31 499",
+    "price": 31499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -253,8 +253,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 18 Pro Max",
-    "price_text": "R0",
-    "price": 0.0,
+    "price_text": "R33 999",
+    "price": 33999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -433,10 +433,10 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
+    "price_text": "R499",
+    "price": 499.0,
+    "old_price_text": "R1 299",
+    "old_price": 1299.0,
     "url": "https://www.istore.co.za/iphone"
   },
   {
@@ -1063,10 +1063,10 @@
     "retailer": "istore",
     "category": "accessories",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
+    "price_text": "R499",
+    "price": 499.0,
+    "old_price_text": "R1 299",
+    "old_price": 1299.0,
     "url": "https://www.istore.co.za/accessories"
   },
   {
