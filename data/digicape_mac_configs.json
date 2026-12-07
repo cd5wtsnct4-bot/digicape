@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:57:58Z",
+  "generated_at": "2026-12-07T06:15:23Z",
   "models": [
     {
       "name": "MacBook Neo",
@@ -1677,7 +1677,7 @@
                 "image": "catalog/_products/2026/Mac/MacBook_Air_M5/MacBook_Air_13_M5/MacBook_Air_13_M5_Midnight/MacBook_Air_13_M5_Midnight_0.jpg",
                 "has_quantity": "1",
                 "sort_order": "3",
-                "quantity": "4",
+                "quantity": "3",
                 "option_1_name": "Processor",
                 "option_1_hex": "#000000",
                 "option_1_swatch": "0",
