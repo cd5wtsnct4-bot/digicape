@@ -672,16 +672,6 @@
   {
     "retailer": "istore",
     "category": "watch",
-    "name": "Apple Watch Series 10",
-    "price_text": "R7 999",
-    "price": 7999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/apple-watch/shop-watch-range"
-  },
-  {
-    "retailer": "istore",
-    "category": "watch",
     "name": "Apple Watch Accessories",
     "price_text": "R299",
     "price": 299.0,

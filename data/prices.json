@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:20:05Z",
+  "generated_at": "2026-12-08T01:22:22Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -9,24 +9,6 @@
     "istore": "iStore"
   },
   "items": [
-    {
-      "category": "AirPods",
-      "title": "AirPods 4",
-      "prices": {
-        "digicape": {
-          "price": 2929.0,
-          "price_text": "R2 929",
-          "url": "https://www.digicape.co.za/category/airpods-all",
-          "stale": false
-        },
-        "istore": {
-          "price": 1999.0,
-          "price_text": "R1 999",
-          "url": "https://www.istore.co.za/airpods",
-          "stale": false
-        }
-      }
-    },
     {
       "category": "AirPods",
       "title": "AirPods 4 with Active Noise Cancellation",
@@ -189,8 +171,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 38999.0,
-          "price_text": "R38 999.00",
+          "price": 38740.98,
+          "price_text": "R38 740.98",
           "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
@@ -734,8 +716,8 @@
       "title": "iPad mini A20 Pro",
       "prices": {
         "digicape": {
-          "price": 12199.0,
-          "price_text": "R12 199",
+          "price": 14199.0,
+          "price_text": "R14 199",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
