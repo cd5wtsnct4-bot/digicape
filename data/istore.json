@@ -42,31 +42,11 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "iMac 24-inch | Apple M4",
-    "price_text": "R29 999",
-    "price": 29999.0,
-    "old_price_text": "R34 299",
-    "old_price": 34299.0,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
     "name": "14-inch MacBook Pro M6",
     "price_text": "R42 999",
     "price": 42999.0,
     "old_price_text": "",
     "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
-    "name": "14-inch MacBook Pro M5",
-    "price_text": "R35 999",
-    "price": 35999.0,
-    "old_price_text": "R40 799",
-    "old_price": 40799.0,
     "url": "https://www.istore.co.za/mac"
   },
   {
@@ -93,8 +73,8 @@
     "retailer": "istore",
     "category": "mac",
     "name": "15-inch MacBook Air M5",
-    "price_text": "R30 599",
-    "price": 30599.0,
+    "price_text": "R32 499",
+    "price": 32499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -135,16 +115,6 @@
     "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
     "price_text": "R62 499",
     "price": 62499.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
-    "name": "MacBook Pro 16-inch | Apple M4",
-    "price_text": "",
-    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -241,6 +211,36 @@
   },
   {
     "retailer": "istore",
+    "category": "mac",
+    "name": "Beats Flex – All-Day Wireless Earphones",
+    "price_text": "R1 599",
+    "price": 1599.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
+    "name": "Mac Studio",
+    "price_text": "R53 999",
+    "price": 53999.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
+    "name": "MacBook Pro M5",
+    "price_text": "R35 999",
+    "price": 35999.0,
+    "old_price_text": "R40 799",
+    "old_price": 40799.0,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 18 Pro",
     "price_text": "R31 499",
@@ -323,8 +323,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 16e",
-    "price_text": "R14 699",
-    "price": 14699.0,
+    "price_text": "R15 699",
+    "price": 15699.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -523,8 +523,8 @@
     "retailer": "istore",
     "category": "ipad",
     "name": "iPad A16",
-    "price_text": "R8 999",
-    "price": 8999.0,
+    "price_text": "R9 499",
+    "price": 9499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/ipad/shop-ipad-range"
@@ -593,8 +593,8 @@
     "retailer": "istore",
     "category": "ipad",
     "name": "iPad A16",
-    "price_text": "R8 999",
-    "price": 8999.0,
+    "price_text": "R9 499",
+    "price": 9499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/ipad/shop-ipad-range"
@@ -682,19 +682,9 @@
   {
     "retailer": "istore",
     "category": "watch",
-    "name": "Apple Watch Series 9 (PRODUCT)RED Aluminium Case with (PRODUCT)RED Sport Band",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/apple-watch/shop-watch-range"
-  },
-  {
-    "retailer": "istore",
-    "category": "watch",
     "name": "Apple Watch SE 3 Sport Band",
-    "price_text": "R5 699",
-    "price": 5699.0,
+    "price_text": "R5 999",
+    "price": 5999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/apple-watch/shop-watch-range"
@@ -883,8 +873,8 @@
     "retailer": "istore",
     "category": "appletv",
     "name": "Apple HomePod (2nd Gen)",
-    "price_text": "R8 179",
-    "price": 8179.0,
+    "price_text": "R8 599",
+    "price": 8599.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/music-and-tech/discover-apple-tv/shop-apple-tv"
