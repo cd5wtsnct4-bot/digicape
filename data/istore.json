@@ -52,6 +52,16 @@
   {
     "retailer": "istore",
     "category": "mac",
+    "name": "14-inch MacBook Pro M5",
+    "price_text": "R42 999",
+    "price": 42999.0,
+    "old_price_text": "R44 799",
+    "old_price": 44799.0,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
     "name": "14-inch MacBook Pro M5 Pro / M5 Max",
     "price_text": "R53 999",
     "price": 53999.0,
@@ -122,9 +132,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R73 499",
-    "price": 73499.0,
+    "name": "Apple Studio Display XDR",
+    "price_text": "R86 999",
+    "price": 86999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -132,9 +142,19 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display XDR",
-    "price_text": "R86 999",
-    "price": 86999.0,
+    "name": "MacBook Pro 16-inch | Apple M4",
+    "price_text": "",
+    "price": null,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
+    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R73 499",
+    "price": 73499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -217,26 +237,6 @@
     "price": 1599.0,
     "old_price_text": "",
     "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
-    "name": "Mac Studio",
-    "price_text": "R53 999",
-    "price": 53999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
-    "name": "MacBook Pro M5",
-    "price_text": "R35 999",
-    "price": 35999.0,
-    "old_price_text": "R40 799",
-    "old_price": 40799.0,
     "url": "https://www.istore.co.za/mac"
   },
   {
@@ -433,10 +433,10 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "R499",
-    "price": 499.0,
-    "old_price_text": "R1 299",
-    "old_price": 1299.0,
+    "price_text": "",
+    "price": null,
+    "old_price_text": "",
+    "old_price": null,
     "url": "https://www.istore.co.za/iphone"
   },
   {
@@ -1043,10 +1043,10 @@
     "retailer": "istore",
     "category": "accessories",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "R499",
-    "price": 499.0,
-    "old_price_text": "R1 299",
-    "old_price": 1299.0,
+    "price_text": "",
+    "price": null,
+    "old_price_text": "",
+    "old_price": null,
     "url": "https://www.istore.co.za/accessories"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:07:24Z",
+  "generated_at": "2026-12-11T09:00:29Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -19,6 +19,12 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
+        "takealot": {
+          "price": 2899.0,
+          "price_text": "R 2,899",
+          "url": "",
+          "stale": false
+        },
         "amazon": {
           "price": 1999.0,
           "price_text": "R1 999.00",
@@ -35,6 +41,12 @@
           "price": 2849.0,
           "price_text": "R2 849",
           "url": "https://www.digicape.co.za/category/airpods-all",
+          "stale": false
+        },
+        "takealot": {
+          "price": 2199.0,
+          "price_text": "R 2,199",
+          "url": "",
           "stale": false
         },
         "istore": {
@@ -67,6 +79,12 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
+        "takealot": {
+          "price": 13399.0,
+          "price_text": "R 13,399",
+          "url": "",
+          "stale": false
+        },
         "istore": {
           "price": 11999.0,
           "price_text": "R11 999",
@@ -83,6 +101,12 @@
           "price": 5099.0,
           "price_text": "R5 099",
           "url": "https://www.digicape.co.za/category/airpods-all",
+          "stale": false
+        },
+        "takealot": {
+          "price": 3999.0,
+          "price_text": "R 3,999",
+          "url": "",
           "stale": false
         },
         "istore": {
@@ -131,6 +155,31 @@
         "istore": {
           "price": 26999.0,
           "price_text": "R26 999",
+          "url": "https://www.istore.co.za/mac",
+          "stale": false
+        }
+      }
+    },
+    {
+      "category": "Mac",
+      "title": "14-inch MacBook Pro M5",
+      "prices": {
+        "digicape": {
+          "price": 53999.0,
+          "price_text": "R53 999",
+          "url": "https://www.digicape.co.za/category/mac-all",
+          "stale": false
+        },
+        "amazon": {
+          "price": 38999.0,
+          "price_text": "R38 999.00",
+          "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
+        "istore": {
+          "price": 42999.0,
+          "price_text": "R42 999",
           "url": "https://www.istore.co.za/mac",
           "stale": false
         }
@@ -224,30 +273,18 @@
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
+        "takealot": {
+          "price": 13799.0,
+          "price_text": "R 13,799",
+          "url": "",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 14999.0,
           "price_text": "R14 999",
           "url": "https://www.istore.co.za/mac",
           "stale": false
-        }
-      }
-    },
-    {
-      "category": "Mac",
-      "title": "MacBook Pro 14-inch (M5 chip)",
-      "prices": {
-        "digicape": {
-          "price": 53999.0,
-          "price_text": "R53 999",
-          "url": "https://www.digicape.co.za/category/mac-all",
-          "stale": false
-        },
-        "amazon": {
-          "price": 40799.0,
-          "price_text": "R40 799.00",
-          "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -790,8 +827,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 33999.0,
-          "price_text": "R33 999.00",
+          "price": 34999.0,
+          "price_text": "R34 999.00",
           "url": "https://www.amazon.co.za/Apple-iPhone-Pro-256GB-Breakthrough/dp/B0FQFZM6QC",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
