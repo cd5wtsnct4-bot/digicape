@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:00:29Z",
+  "generated_at": "2026-12-12T05:13:21Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -162,31 +162,6 @@
     },
     {
       "category": "Mac",
-      "title": "14-inch MacBook Pro M5",
-      "prices": {
-        "digicape": {
-          "price": 53999.0,
-          "price_text": "R53 999",
-          "url": "https://www.digicape.co.za/category/mac-all",
-          "stale": false
-        },
-        "amazon": {
-          "price": 38999.0,
-          "price_text": "R38 999.00",
-          "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
-        },
-        "istore": {
-          "price": 42999.0,
-          "price_text": "R42 999",
-          "url": "https://www.istore.co.za/mac",
-          "stale": false
-        }
-      }
-    },
-    {
-      "category": "Mac",
       "title": "14-inch MacBook Pro M6",
       "prices": {
         "digicape": {
@@ -285,6 +260,25 @@
           "price_text": "R14 999",
           "url": "https://www.istore.co.za/mac",
           "stale": false
+        }
+      }
+    },
+    {
+      "category": "Mac",
+      "title": "MacBook Pro 14-inch (M5 chip)",
+      "prices": {
+        "digicape": {
+          "price": 53999.0,
+          "price_text": "R53 999",
+          "url": "https://www.digicape.co.za/category/mac-all",
+          "stale": false
+        },
+        "amazon": {
+          "price": 38999.0,
+          "price_text": "R38 999.00",
+          "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -476,7 +470,7 @@
     },
     {
       "category": "Watch",
-      "title": "Apple Watch Ultra 3 Ocean Band",
+      "title": "Apple Watch Ultra 3 Trail Loop",
       "prices": {
         "digicape": {
           "price": 19499.0,
@@ -494,18 +488,12 @@
     },
     {
       "category": "Watch",
-      "title": "Apple Watch Ultra 3 Trail Loop",
+      "title": "Apple Watch Ultra 3 with Ocean Band",
       "prices": {
         "digicape": {
           "price": 19499.0,
           "price_text": "R19 499",
           "url": "https://www.digicape.co.za/category/watch-all",
-          "stale": false
-        },
-        "istore": {
-          "price": 13999.0,
-          "price_text": "R13 999",
-          "url": "https://www.istore.co.za/apple-watch/shop-watch-range",
           "stale": false
         }
       }
@@ -679,8 +667,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 25299.0,
-          "price_text": "R25 299.00",
+          "price": 17281.75,
+          "price_text": "R17 281.75",
           "url": "https://www.amazon.co.za/Apple-iPad-Air-13-inch-Landscape/dp/B0D3JBG3FP",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
