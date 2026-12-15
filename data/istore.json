@@ -102,9 +102,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R62 499",
-    "price": 62499.0,
+    "name": "Apple Studio Display",
+    "price_text": "R47 999",
+    "price": 47999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -112,9 +112,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display",
-    "price_text": "R47 999",
-    "price": 47999.0,
+    "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R62 499",
+    "price": 62499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -132,9 +132,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R73 499",
-    "price": 73499.0,
+    "name": "Apple Studio Display XDR",
+    "price_text": "R86 999",
+    "price": 86999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -142,9 +142,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display XDR",
-    "price_text": "R86 999",
-    "price": 86999.0,
+    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R73 499",
+    "price": 73499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -693,10 +693,10 @@
     "retailer": "istore",
     "category": "watch",
     "name": "Apple Watch Ultra 3 Ocean Band",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
+    "price_text": "R13 999",
+    "price": 13999.0,
+    "old_price_text": "R15 999",
+    "old_price": 15999.0,
     "url": "https://www.istore.co.za/apple-watch/shop-watch-range"
   },
   {
@@ -805,6 +805,16 @@
     "name": "Apple AirPods 4",
     "price_text": "R1 999",
     "price": 1999.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/airpods"
+  },
+  {
+    "retailer": "istore",
+    "category": "airpods",
+    "name": "AirPods Max 2 - Silver (RED)",
+    "price_text": "R11 999",
+    "price": 11999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/airpods"
@@ -952,6 +962,16 @@
   {
     "retailer": "istore",
     "category": "accessories",
+    "name": "Apple HomePod mini 2",
+    "price_text": "R3 499",
+    "price": 3499.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/accessories"
+  },
+  {
+    "retailer": "istore",
+    "category": "accessories",
     "name": "Beats 360 Over‑Ear Headphones",
     "price_text": "R7 499",
     "price": 7499.0,
@@ -983,8 +1003,8 @@
     "retailer": "istore",
     "category": "accessories",
     "name": "Apple Watch Nike Sport Band (New)",
-    "price_text": "",
-    "price": null,
+    "price_text": "R1 199",
+    "price": 1199.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"
@@ -1175,16 +1195,6 @@
     "name": "Apple AirPods 4",
     "price_text": "R1 999",
     "price": 1999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/accessories"
-  },
-  {
-    "retailer": "istore",
-    "category": "accessories",
-    "name": "Beats Pill Wireless Bluetooth Speaker",
-    "price_text": "R3 599",
-    "price": 3599.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"

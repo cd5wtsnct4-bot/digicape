@@ -3,24 +3,48 @@
     "retailer": "amazon",
     "category": "mac",
     "name": "Apple MacBook Air 13-inch Laptop with M4 chip: Built for Apple Intelligence, 13.6-inch Liquid Retina Display, 24GB Unified Memory, 512GB SSD Storage, 12MP Center Stage Camera, Touch ID; Silver",
-    "price_text": "R29,999.00",
-    "price": 29999.0,
+    "price_text": "R18,599.00",
+    "price": 18599.0,
     "url": "https://www.amazon.co.za/Apple-MacBook-13-inch-Laptop-chip/dp/B0DZDBM3DV"
   },
   {
     "retailer": "amazon",
-    "category": "mac",
-    "name": "Apple MacBook Pro Laptop with M4 Pro chip with 12 core CPU and 16 core GPU: Built for Apple Intelligence, 14.2-inch Liquid Retina XDR Display, 24GB Unified Memory, 512GB SSD Storage; Space Black",
-    "price_text": "R43 015.17",
-    "price": 43015.17,
-    "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0DLHFMRTT"
+    "category": "ipad",
+    "name": "Apple iPad Air 13-inch (M2): Liquid Retina display, 512GB, Landscape 12MP Front Camera/12MP Back Camera, Wi-Fi 6E, Touch ID, All-Day Battery Life - Blue",
+    "price_text": "R17 281.75",
+    "price": 17281.75,
+    "url": "https://www.amazon.co.za/Apple-iPad-Air-13-inch-Landscape/dp/B0D3JBG3FP"
   },
   {
     "retailer": "amazon",
-    "category": "appletv",
-    "name": "Apple 2022 Apple TV 4K Wi‑Fi + Ethernet with 128GB storage (3rd generation)",
-    "price_text": "R7,699.00",
-    "price": 7699.0,
-    "url": "https://www.amazon.co.za/Apple-Wi%E2%80%91Fi-Ethernet-storage-generation/dp/B0CZ9G2LB8"
+    "category": "iphone",
+    "name": "Apple Iphone 17 Pro Max 256GB: 6.9-inch Display with Promotion, A19 Chip, Best Battery Life in Any Ever, Fusion Camera System, Center Stage Front Silver",
+    "price_text": "R27 999.00",
+    "price": 27999.0,
+    "url": "https://www.amazon.co.za/Apple-iPhone-Pro-Max-256GB/dp/B0FQFH63DX"
+  },
+  {
+    "retailer": "amazon",
+    "category": "watch",
+    "name": "Apple Watch SE 3 GPS + Cellular 44mm Smartwatch with Midnight Aluminium Case with Midnight Sport Band - M/L. Fitness and Sleep Trackers, Heart Rate Monitor, Always-On Display, Water Resistant",
+    "price_text": "R7 999.00",
+    "price": 7999.0,
+    "url": "https://www.amazon.co.za/Apple-Cellular-Smartwatch-Starlight-Aluminium/dp/B0FQFT6XYL"
+  },
+  {
+    "retailer": "amazon",
+    "category": "airpods",
+    "name": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation, Bluetooth Headphones, Adaptive Audio, Transparency Mode, Personalised Spatial Audio, USB C Charging Case, Wireless Charging, H2 Chip",
+    "price_text": "R1 999.00",
+    "price": 1999.0,
+    "url": "https://www.amazon.co.za/Apple-Cancellation-Headphones-Transparency-Personalised/dp/B0DGJ7M995"
+  },
+  {
+    "retailer": "amazon",
+    "category": "airpods",
+    "name": "Apple AirPods Max Wireless Over‑Ear Headphones, Pro‑Level Active Noise Cancellation, Transparency Mode, Personalised Spatial Audio, USB‑C Charging, Bluetooth Headphones for iPhone, Blue",
+    "price_text": "R9 999.00",
+    "price": 9999.0,
+    "url": "https://www.amazon.co.za/Apple-AirPods-Max-Space-Gray/dp/B08Q4LRXCG"
   }
 ]
