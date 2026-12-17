@@ -283,8 +283,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 17 Pro Max",
-    "price_text": "R27 999",
-    "price": 27999.0,
+    "price_text": "R32 999",
+    "price": 32999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -293,10 +293,10 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 17 Pro",
-    "price_text": "R24 999",
-    "price": 24999.0,
-    "old_price_text": "R24 999",
-    "old_price": 24999.0,
+    "price_text": "R30 499",
+    "price": 30499.0,
+    "old_price_text": "R30 499",
+    "old_price": 30499.0,
     "url": "https://www.istore.co.za/iphone"
   },
   {
@@ -452,16 +452,6 @@
   {
     "retailer": "istore",
     "category": "iphone",
-    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/iphone"
-  },
-  {
-    "retailer": "istore",
-    "category": "iphone",
     "name": "JBL Flip 7 Portable Bluetooth Speaker",
     "price_text": "R1 999",
     "price": 1999.0,
@@ -475,6 +465,16 @@
     "name": "Beats Powerbeats Pro 2 High-Performance Earbuds",
     "price_text": "R5 499",
     "price": 5499.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/iphone"
+  },
+  {
+    "retailer": "istore",
+    "category": "iphone",
+    "name": "Apple AirPods 4",
+    "price_text": "R1 999",
+    "price": 1999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -1092,16 +1092,6 @@
   {
     "retailer": "istore",
     "category": "accessories",
-    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/accessories"
-  },
-  {
-    "retailer": "istore",
-    "category": "accessories",
     "name": "JBL Flip 7 Portable Bluetooth Speaker",
     "price_text": "R1 999",
     "price": 1999.0,
@@ -1195,6 +1185,16 @@
     "name": "Apple AirPods 4",
     "price_text": "R1 999",
     "price": 1999.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/accessories"
+  },
+  {
+    "retailer": "istore",
+    "category": "accessories",
+    "name": "Beats Pill Wireless Bluetooth Speaker",
+    "price_text": "R3 599",
+    "price": 3599.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:28:20Z",
+  "generated_at": "2026-12-17T21:53:11Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -283,6 +283,24 @@
     },
     {
       "category": "Mac",
+      "title": "MacBook Pro 14-inch (M5 chip) Pro 15-core CPU/16-core GPU 24GB 2TB SSD",
+      "prices": {
+        "digicape": {
+          "price": 55599.0,
+          "price_text": "R 55,599",
+          "url": "https://www.digicape.co.za/product/macbook-pro-14inch-m5-chip",
+          "stale": false
+        },
+        "takealot": {
+          "price": 54999.0,
+          "price_text": "R 54,999",
+          "url": "",
+          "stale": false
+        }
+      }
+    },
+    {
+      "category": "Mac",
       "title": "MacBook Pro 16-inch (M5 chip)",
       "prices": {
         "digicape": {
@@ -339,6 +357,12 @@
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         },
+        "amazon": {
+          "price": 7999.0,
+          "price_text": "R7 999.00",
+          "url": "https://www.amazon.co.za/Apple-Cellular-Smartwatch-Starlight-Aluminium/dp/B0FQFT6XYL",
+          "stale": false
+        },
         "istore": {
           "price": 5999.0,
           "price_text": "R5 999",
@@ -391,6 +415,12 @@
           "price": 8999.0,
           "price_text": "R8 999",
           "url": "https://www.digicape.co.za/category/watch-all",
+          "stale": false
+        },
+        "amazon": {
+          "price": 7999.0,
+          "price_text": "R7 999.00",
+          "url": "https://amazon.co.za/Apple-Watch-Smartwatch-Aluminium-Always/dp/B0FQG1VWHW",
           "stale": false
         }
       }
@@ -542,6 +572,13 @@
           "price_text": "R16 199",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 13499.0,
+          "price_text": "R13 499.00",
+          "url": "https://www.amazon.co.za/Apple-iPad-Air-11-inch-M4/dp/B0GQWC3GV9",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         },
         "istore": {
           "price": 13499.0,
@@ -741,6 +778,13 @@
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
+        "amazon": {
+          "price": 21499.0,
+          "price_text": "R21 499.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-256GB-ProMotion-Resistance/dp/B0FQG2GDD9",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
+        },
         "istore": {
           "price": 22299.0,
           "price_text": "R22 299",
@@ -760,8 +804,8 @@
           "stale": false
         },
         "istore": {
-          "price": 24999.0,
-          "price_text": "R24 999",
+          "price": 30499.0,
+          "price_text": "R30 499",
           "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
@@ -778,8 +822,8 @@
           "stale": false
         },
         "istore": {
-          "price": 27999.0,
-          "price_text": "R27 999",
+          "price": 32999.0,
+          "price_text": "R32 999",
           "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
