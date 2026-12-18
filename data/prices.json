@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:06:22Z",
+  "generated_at": "2026-12-18T17:43:22Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -794,6 +794,12 @@
           "price_text": "R19 799",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
+        },
+        "istore": {
+          "price": 19999.0,
+          "price_text": "R19 999",
+          "url": "https://www.istore.co.za/iphone",
+          "stale": false
         }
       }
     },
@@ -852,8 +858,8 @@
           "stale": false
         },
         "amazon": {
-          "price": 33999.0,
-          "price_text": "R33 999.00",
+          "price": 34999.0,
+          "price_text": "R34 999.00",
           "url": "https://www.amazon.co.za/Apple-iPhone-Pro-256GB-Breakthrough/dp/B0FQFZM6QC",
           "stale": false,
           "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
