@@ -65,8 +65,8 @@
     "name": "16-inch MacBook Pro M5 Pro / M5 Max",
     "price_text": "R64 999",
     "price": 64999.0,
-    "old_price_text": "",
-    "old_price": null,
+    "old_price_text": "R64 999",
+    "old_price": 64999.0,
     "url": "https://www.istore.co.za/mac"
   },
   {
@@ -102,16 +102,6 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R62 499",
-    "price": 62499.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
     "name": "Apple Studio Display",
     "price_text": "R47 999",
     "price": 47999.0,
@@ -122,9 +112,19 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
-    "price_text": "R73 499",
-    "price": 73499.0,
+    "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R62 499",
+    "price": 62499.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
+    "name": "MacBook Pro 16-inch | Apple M4",
+    "price_text": "",
+    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -142,9 +142,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "MacBook Pro 16-inch | Apple M4",
-    "price_text": "",
-    "price": null,
+    "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
+    "price_text": "R73 499",
+    "price": 73499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -332,16 +332,6 @@
   {
     "retailer": "istore",
     "category": "iphone",
-    "name": "iPhone 16",
-    "price_text": "R19 999",
-    "price": 19999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/iphone"
-  },
-  {
-    "retailer": "istore",
-    "category": "iphone",
     "name": "iPhone 15",
     "price_text": "R16 999",
     "price": 16999.0,
@@ -475,6 +465,16 @@
     "name": "Beats Powerbeats Pro 2 High-Performance Earbuds",
     "price_text": "R5 499",
     "price": 5499.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/iphone"
+  },
+  {
+    "retailer": "istore",
+    "category": "iphone",
+    "name": "Apple AirPods 4",
+    "price_text": "R1 999",
+    "price": 1999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -633,8 +633,8 @@
     "retailer": "istore",
     "category": "watch",
     "name": "Apple Watch Series 12",
-    "price_text": "R9 099",
-    "price": 9099.0,
+    "price_text": "R9 699",
+    "price": 9699.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/apple-watch/shop-watch-range"
@@ -872,16 +872,6 @@
   {
     "retailer": "istore",
     "category": "appletv",
-    "name": "2022 Apple TV 4K (3rd Gen)",
-    "price_text": "",
-    "price": null,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/music-and-tech/discover-apple-tv/shop-apple-tv"
-  },
-  {
-    "retailer": "istore",
-    "category": "appletv",
     "name": "Apple HomePod (2nd Gen)",
     "price_text": "R8 599",
     "price": 8599.0,
@@ -915,16 +905,6 @@
     "name": "TV & Home Accessories",
     "price_text": "R599",
     "price": 599.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/music-and-tech/discover-apple-tv/shop-apple-tv"
-  },
-  {
-    "retailer": "istore",
-    "category": "appletv",
-    "name": "2022 Apple TV 4K (3rd Gen)",
-    "price_text": "",
-    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/music-and-tech/discover-apple-tv/shop-apple-tv"

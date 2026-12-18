@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:03:26Z",
+  "generated_at": "2026-12-18T12:06:22Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -793,12 +793,6 @@
           "price": 19799.0,
           "price_text": "R19 799",
           "url": "https://www.digicape.co.za/category/iphone-all",
-          "stale": false
-        },
-        "istore": {
-          "price": 19999.0,
-          "price_text": "R19 999",
-          "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
       }
