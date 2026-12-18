@@ -102,16 +102,6 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display",
-    "price_text": "R47 999",
-    "price": 47999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/mac"
-  },
-  {
-    "retailer": "istore",
-    "category": "mac",
     "name": "14-inch MacBook Pro with PROLED XDR Display M5 Pro",
     "price_text": "R62 499",
     "price": 62499.0,
@@ -122,9 +112,9 @@
   {
     "retailer": "istore",
     "category": "mac",
-    "name": "Apple Studio Display XDR",
-    "price_text": "R86 999",
-    "price": 86999.0,
+    "name": "Apple Studio Display",
+    "price_text": "R47 999",
+    "price": 47999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -135,6 +125,16 @@
     "name": "16-inch MacBook Pro with PROLED XDR Display M5 Pro",
     "price_text": "R73 499",
     "price": 73499.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/mac"
+  },
+  {
+    "retailer": "istore",
+    "category": "mac",
+    "name": "Apple Studio Display XDR",
+    "price_text": "R86 999",
+    "price": 86999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/mac"
@@ -285,8 +285,8 @@
     "name": "iPhone 17 Pro Max",
     "price_text": "R32 999",
     "price": 32999.0,
-    "old_price_text": "",
-    "old_price": null,
+    "old_price_text": "R32 999",
+    "old_price": 32999.0,
     "url": "https://www.istore.co.za/iphone"
   },
   {
@@ -303,8 +303,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "iPhone 17",
-    "price_text": "R22 299",
-    "price": 22299.0,
+    "price_text": "R23 499",
+    "price": 23499.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -433,8 +433,8 @@
     "retailer": "istore",
     "category": "iphone",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "R1 299",
-    "price": 1299.0,
+    "price_text": "",
+    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -445,6 +445,16 @@
     "name": "Beats USB-A to USB-C Woven Cable (1.5m)",
     "price_text": "R549",
     "price": 549.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/iphone"
+  },
+  {
+    "retailer": "istore",
+    "category": "iphone",
+    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones",
+    "price_text": "",
+    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -465,16 +475,6 @@
     "name": "Beats Powerbeats Pro 2 High-Performance Earbuds",
     "price_text": "R5 499",
     "price": 5499.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/iphone"
-  },
-  {
-    "retailer": "istore",
-    "category": "iphone",
-    "name": "Apple AirPods 4",
-    "price_text": "R1 999",
-    "price": 1999.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/iphone"
@@ -543,8 +543,8 @@
     "retailer": "istore",
     "category": "ipad",
     "name": "iPad mini A17 Pro",
-    "price_text": "R13 999",
-    "price": 13999.0,
+    "price_text": "R11 999",
+    "price": 11999.0,
     "old_price_text": "R15 299",
     "old_price": 15299.0,
     "url": "https://www.istore.co.za/ipad/shop-ipad-range"
@@ -603,8 +603,8 @@
     "retailer": "istore",
     "category": "ipad",
     "name": "iPad mini A17 Pro",
-    "price_text": "R13 999",
-    "price": 13999.0,
+    "price_text": "R11 999",
+    "price": 11999.0,
     "old_price_text": "R15 299",
     "old_price": 15299.0,
     "url": "https://www.istore.co.za/ipad/shop-ipad-range"
@@ -1063,8 +1063,8 @@
     "retailer": "istore",
     "category": "accessories",
     "name": "Beats Rugged Case with MagSafe and Camera Control for iPhone 17 Pro",
-    "price_text": "R1 299",
-    "price": 1299.0,
+    "price_text": "",
+    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"
@@ -1085,6 +1085,16 @@
     "name": "Beats USB-C to USB-C Woven Cable (1.5 m)",
     "price_text": "R549",
     "price": 549.0,
+    "old_price_text": "",
+    "old_price": null,
+    "url": "https://www.istore.co.za/accessories"
+  },
+  {
+    "retailer": "istore",
+    "category": "accessories",
+    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones",
+    "price_text": "",
+    "price": null,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"
@@ -1185,16 +1195,6 @@
     "name": "Apple AirPods 4",
     "price_text": "R1 999",
     "price": 1999.0,
-    "old_price_text": "",
-    "old_price": null,
-    "url": "https://www.istore.co.za/accessories"
-  },
-  {
-    "retailer": "istore",
-    "category": "accessories",
-    "name": "Beats Pill Wireless Bluetooth Speaker",
-    "price_text": "R3 599",
-    "price": 3599.0,
     "old_price_text": "",
     "old_price": null,
     "url": "https://www.istore.co.za/accessories"
