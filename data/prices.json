@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:58:38Z",
+  "generated_at": "2026-12-20T03:45:52Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -23,12 +23,6 @@
           "price": 3999.0,
           "price_text": "R 3,999",
           "url": "",
-          "stale": false
-        },
-        "amazon": {
-          "price": 1999.0,
-          "price_text": "R1 999.00",
-          "url": "https://www.amazon.co.za/Apple-Cancellation-Headphones-Transparency-Personalised/dp/B0DGJ7M995",
           "stale": false
         }
       }

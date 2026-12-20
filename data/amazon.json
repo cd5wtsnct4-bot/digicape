@@ -1,18 +1,1 @@
-[
-  {
-    "retailer": "amazon",
-    "category": "mac",
-    "name": "Apple MacBook Air 13-inch Laptop with M4 chip: Built for Apple Intelligence, 13.6-inch Liquid Retina Display, 24GB Unified Memory, 512GB SSD Storage, 12MP Center Stage Camera, Touch ID; Silver",
-    "price_text": "(window.AmazonUIPageJS ? AmazonUIPageJS : P).when('dpJsAssetsLoadMarker').execute(function() {\n  (window.AmazonUIPageJS ? AmazonUIPageJS : P).load.js('https://m.media-amazon.com/images/I/414mAonLrZL._RC|51uQ662IBTL.js,01wFfxST+ZL.js,018-nGQj6aL.js,11uacn9D5ZL.js,41Debmz01QL.js,11wgbT+iLbL.js,21Kuwp90mSL.js,110SJ0xcEvL.js,51tue03KFJL.js,21cjS8PvBhL.js,31zDXuckuOL.js,311zP7kfZ8L.js,813lZGVIwWL.js,41AcbqDuNcL.js,41bnoyM+GOL.js,5180ig49jdL.js,316hSr46GXL.js,316fSGYPyVL.js,11a+lhxkUrL.js,11PUEGgF9FL.js,118BpKYo5gL.js,416ub16xtCL.js,01TQyo0bnIL.js,31aNcDaBiZL.js,61dR72XNAhL.js,212y+0gKg2L.js,01GhKb2usNL.js,111zW1Nhl9L.js,013eoEBTVUL.js,41gyrXLIJzL.js,21YKKd5nZhL.js,014kCoIHgIL.js,31n1fArP0iL.js,21cGVGS4jDL.js,01+oIQ0jY7L.js,41EerNpd9AL.js,31-fjMzLO2L.js,510pMqUVqkL.js,51SDPA5ECkL.js,31vI2qZfDdL.js,11rRJL1puzL.js,31mAYKjJfpL.js,21HwReYdTbL.js,11K5qCK19CL.js,01cKKCPmIbL.js,31LGDiE3tcL.js,210nkE7VIFL.js,11RA63NYs0L.js,01CWV6hGTDL.js_.js?AUIClients/');\n});",
-    "price": 414.51662,
-    "url": "https://www.amazon.co.za/Apple-MacBook-13-inch-Laptop-chip/dp/B0DZDBM3DV"
-  },
-  {
-    "retailer": "amazon",
-    "category": "airpods",
-    "name": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation, Bluetooth Headphones, Adaptive Audio, Transparency Mode, Personalised Spatial Audio, USB C Charging Case, Wireless Charging, H2 Chip",
-    "price_text": "R1 999.00",
-    "price": 1999.0,
-    "url": "https://www.amazon.co.za/Apple-Cancellation-Headphones-Transparency-Personalised/dp/B0DGJ7M995"
-  }
-]
+[]
