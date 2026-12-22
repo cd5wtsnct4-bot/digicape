@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:09:05Z",
+  "generated_at": "2026-12-22T13:35:27Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -361,6 +361,12 @@
           "price": 5999.0,
           "price_text": "R5 999",
           "url": "https://www.digicape.co.za/category/watch-all",
+          "stale": false
+        },
+        "amazon": {
+          "price": 7999.0,
+          "price_text": "R7 999.00",
+          "url": "https://www.amazon.co.za/Apple-Cellular-Smartwatch-Starlight-Aluminium/dp/B0FQFT6XYL",
           "stale": false
         },
         "istore": {
@@ -758,13 +764,6 @@
           "price_text": "R30 899",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
-        },
-        "amazon": {
-          "price": 19999.0,
-          "price_text": "R19 999.00",
-          "url": "https://www.amazon.co.za/Apple-iPhone-Plus-128-Intelligence/dp/B0DGHPQY7L",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
