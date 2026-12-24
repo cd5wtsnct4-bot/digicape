@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:20:04Z",
+  "generated_at": "2026-12-24T22:35:09Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -415,12 +415,6 @@
           "price": 8999.0,
           "price_text": "R8 999",
           "url": "https://www.digicape.co.za/category/watch-all",
-          "stale": false
-        },
-        "amazon": {
-          "price": 7999.0,
-          "price_text": "R7 999.00",
-          "url": "https://amazon.co.za/Apple-Watch-Smartwatch-Aluminium-Always/dp/B0FQG1VWHW",
           "stale": false
         }
       }
