@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:09:46Z",
+  "generated_at": "2026-12-25T22:35:07Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -18,12 +18,6 @@
           "price_text": "R2 839",
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
-        },
-        "takealot": {
-          "price": 3999.0,
-          "price_text": "R 3,999",
-          "url": "",
-          "stale": false
         }
       }
     },
@@ -35,12 +29,6 @@
           "price": 2849.0,
           "price_text": "R2 849",
           "url": "https://www.digicape.co.za/category/airpods-all",
-          "stale": false
-        },
-        "takealot": {
-          "price": 2399.0,
-          "price_text": "R 2,399",
-          "url": "",
           "stale": false
         },
         "istore": {
@@ -73,12 +61,6 @@
           "url": "https://www.digicape.co.za/category/airpods-all",
           "stale": false
         },
-        "takealot": {
-          "price": 13399.0,
-          "price_text": "R 13,399",
-          "url": "",
-          "stale": false
-        },
         "istore": {
           "price": 11999.0,
           "price_text": "R11 999",
@@ -95,12 +77,6 @@
           "price": 5099.0,
           "price_text": "R5 099",
           "url": "https://www.digicape.co.za/category/airpods-all",
-          "stale": false
-        },
-        "takealot": {
-          "price": 4999.0,
-          "price_text": "R 4,999",
-          "url": "",
           "stale": false
         },
         "istore": {
@@ -235,13 +211,6 @@
           "url": "https://www.digicape.co.za/category/mac-all",
           "stale": false
         },
-        "takealot": {
-          "price": 13899.0,
-          "price_text": "R 13,899",
-          "url": "",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
-        },
         "istore": {
           "price": 14999.0,
           "price_text": "R14 999",
@@ -258,49 +227,6 @@
           "price": 53999.0,
           "price_text": "R53 999",
           "url": "https://www.digicape.co.za/category/mac-all",
-          "stale": false
-        },
-        "takealot": {
-          "price": 47999.0,
-          "price_text": "R 47,999",
-          "url": "",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
-        }
-      }
-    },
-    {
-      "category": "Mac",
-      "title": "MacBook Pro 14-inch (M5 chip) Pro 15-core CPU/16-core GPU 24GB 1TB SSD",
-      "prices": {
-        "digicape": {
-          "price": 53999.0,
-          "price_text": "R 53,999",
-          "url": "https://www.digicape.co.za/product/macbook-pro-14inch-m5-chip",
-          "stale": false
-        },
-        "takealot": {
-          "price": 47999.0,
-          "price_text": "R 47,999",
-          "url": "",
-          "stale": false
-        }
-      }
-    },
-    {
-      "category": "Mac",
-      "title": "MacBook Pro 14-inch (M5 chip) Pro 15-core CPU/16-core GPU 24GB 2TB SSD",
-      "prices": {
-        "digicape": {
-          "price": 55599.0,
-          "price_text": "R 55,599",
-          "url": "https://www.digicape.co.za/product/macbook-pro-14inch-m5-chip",
-          "stale": false
-        },
-        "takealot": {
-          "price": 54999.0,
-          "price_text": "R 54,999",
-          "url": "",
           "stale": false
         }
       }
