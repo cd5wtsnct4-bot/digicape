@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:29:23Z",
+  "generated_at": "2026-12-27T04:25:14Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -104,8 +104,8 @@
           "stale": false
         },
         "istore": {
-          "price": 4499.0,
-          "price_text": "R4 499",
+          "price": 5499.0,
+          "price_text": "R5 499",
           "url": "https://www.istore.co.za/airpods",
           "stale": false
         }
@@ -568,8 +568,8 @@
           "stale": false
         },
         "istore": {
-          "price": 13499.0,
-          "price_text": "R13 499",
+          "price": 16199.0,
+          "price_text": "R16 199",
           "url": "https://www.istore.co.za/ipad/shop-ipad-range",
           "stale": false
         }
@@ -604,8 +604,8 @@
           "stale": false
         },
         "istore": {
-          "price": 17499.0,
-          "price_text": "R17 499",
+          "price": 20499.0,
+          "price_text": "R20 499",
           "url": "https://www.istore.co.za/ipad/shop-ipad-range",
           "stale": false
         }
@@ -801,13 +801,6 @@
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
         },
-        "amazon": {
-          "price": 39999.0,
-          "price_text": "R39 999.00",
-          "url": "https://www.amazon.co.za/Apple-iPhone-Pro-Max-256GB/dp/B0FQFH63DX",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
-        },
         "istore": {
           "price": 32999.0,
           "price_text": "R32 999",
@@ -827,8 +820,8 @@
           "stale": false
         },
         "istore": {
-          "price": 17299.0,
-          "price_text": "R17 299",
+          "price": 17999.0,
+          "price_text": "R17 999",
           "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
@@ -845,8 +838,8 @@
           "stale": false
         },
         "istore": {
-          "price": 31499.0,
-          "price_text": "R31 499",
+          "price": 30699.0,
+          "price_text": "R30 699",
           "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
@@ -863,8 +856,8 @@
           "stale": false
         },
         "istore": {
-          "price": 33999.0,
-          "price_text": "R33 999",
+          "price": 33499.0,
+          "price_text": "R33 499",
           "url": "https://www.istore.co.za/iphone",
           "stale": false
         }
