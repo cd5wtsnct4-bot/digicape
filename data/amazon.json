@@ -2,17 +2,17 @@
   {
     "retailer": "amazon",
     "category": "mac",
-    "name": "Apple MacBook Pro Laptop with M5 chip with 10 core CPU and 10 core GPU: Built for Apple Intelligence, 14.2-inch Liquid Retina XDR Display, 16GB Unified Memory, 1TB SSD; Space Black",
-    "price_text": "R38 999.00",
-    "price": 38999.0,
-    "url": "https://www.amazon.co.za/Apple-MacBook-Laptop-chip-core/dp/B0FWD51XLG"
+    "name": "Apple MacBook Air 13-inch Laptop M5 chip (10-core CPU and 8-core GPU): Built for AI, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage, Touch ID, Wi-Fi 7; Midnight",
+    "price_text": "R23 999.00",
+    "price": 23999.0,
+    "url": "https://www.amazon.co.za/Apple-MacBook-13-inch-Laptop-10-core/dp/B0GR1P2GC5"
   },
   {
     "retailer": "amazon",
     "category": "iphone",
-    "name": "Apple iPhone 17 Pro Max 1TB: 6.9-inch Display with ProMotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver",
-    "price_text": "R36 540.54",
-    "price": 36540.54,
-    "url": "https://www.amazon.co.za/Apple-iPhone-Pro-Max-256GB/dp/B0FQFH63DX"
+    "name": "Apple iPhone 16 Plus 512 GB: 5G Smartphone with Apple Intelligence, Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; White",
+    "price_text": "R30 868.88",
+    "price": 30868.88,
+    "url": "https://www.amazon.co.za/Apple-iPhone-Plus-128-Intelligence/dp/B0DGHPQY7L"
   }
 ]
