@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:00:07Z",
+  "generated_at": "2026-12-31T23:15:25Z",
   "baseline_retailer": "digicape",
   "retailer_labels": {
     "digicape": "Digicape",
@@ -327,12 +327,6 @@
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
         },
-        "amazon": {
-          "price": 7999.0,
-          "price_text": "R7 999.00",
-          "url": "https://www.amazon.co.za/Apple-Cellular-Smartwatch-Starlight-Aluminium/dp/B0FQFT6XYL",
-          "stale": false
-        },
         "istore": {
           "price": 5999.0,
           "price_text": "R5 999",
@@ -386,6 +380,12 @@
           "price_text": "R8 999",
           "url": "https://www.digicape.co.za/category/watch-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 7999.0,
+          "price_text": "R7 999.00",
+          "url": "https://amazon.co.za/Apple-Watch-Smartwatch-Aluminium-Always/dp/B0FQG1VWHW",
+          "stale": false
         }
       }
     },
@@ -424,8 +424,8 @@
           "stale": false
         },
         "istore": {
-          "price": 13999.0,
-          "price_text": "R13 999",
+          "price": 15999.0,
+          "price_text": "R15 999",
           "url": "https://www.istore.co.za/apple-watch/shop-watch-range",
           "stale": false
         }
@@ -442,8 +442,8 @@
           "stale": false
         },
         "istore": {
-          "price": 14499.0,
-          "price_text": "R14 499",
+          "price": 16499.0,
+          "price_text": "R16 499",
           "url": "https://www.istore.co.za/apple-watch/shop-watch-range",
           "stale": false
         }
@@ -608,6 +608,13 @@
           "price_text": "R9 499",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 8499.0,
+          "price_text": "R8 499.00",
+          "url": "https://www.amazon.co.za/Apple-iPad-A16-chip-11-inch/dp/B0DZ78275R",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -632,6 +639,13 @@
           "price_text": "R19 299",
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 16874.43,
+          "price_text": "R16 874.43",
+          "url": "https://www.amazon.co.za/Apple-iPad-Air-13-inch-Landscape/dp/B0D3JBG3FP",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
@@ -669,16 +683,9 @@
           "url": "https://www.digicape.co.za/category/ipad-all",
           "stale": false
         },
-        "amazon": {
-          "price": 17959.39,
-          "price_text": "R17 959.39",
-          "url": "https://www.amazon.co.za/Apple-iPad-mini-A17-Pro/dp/B0DK43XKCQ",
-          "stale": false,
-          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
-        },
         "istore": {
-          "price": 11999.0,
-          "price_text": "R11 999",
+          "price": 15299.0,
+          "price_text": "R15 299",
           "url": "https://www.istore.co.za/ipad/shop-ipad-range",
           "stale": false
         }
@@ -729,6 +736,13 @@
           "price_text": "R30 899",
           "url": "https://www.digicape.co.za/category/iphone-all",
           "stale": false
+        },
+        "amazon": {
+          "price": 19999.0,
+          "price_text": "R19 999.00",
+          "url": "https://www.amazon.co.za/Apple-iPhone-Plus-128-Intelligence/dp/B0DGHPQY7L",
+          "stale": false,
+          "note": "Listed by this retailer as a specific configuration — Digicape's price is the base 'from' price for this model line, not necessarily this exact spec."
         }
       }
     },
